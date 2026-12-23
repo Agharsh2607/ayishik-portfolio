@@ -102,7 +102,39 @@ This portfolio is personal work. Please refer to individual project repositories
 
 ## 🌐 Live Site
 
-Visit my portfolio: https://ayishikgupta.com
+Visit my portfolio: https://agharsh2607.github.io/ayishik-portfolio
+
+---
+
+## 🔍 SEO Optimization
+
+This portfolio is fully optimized for search engines with:
+
+- ✅ **Comprehensive meta tags** (keywords, Open Graph, Twitter Cards)
+- ✅ **Structured data** (JSON-LD schemas for Person, WebSite, ProfilePage)
+- ✅ **XML sitemap** with all portfolio pages
+- ✅ **Optimized robots.txt** for search engine crawling
+- ✅ **Social media previews** for LinkedIn, Facebook, Twitter, WhatsApp
+- ✅ **Descriptive alt text** on all images
+- ✅ **Mobile-responsive** and performance optimized
+- ✅ **Search Console ready** for Google and Bing
+
+### SEO Documentation
+
+- **[SEO Implementation Guide](./SEO-GUIDE.md)** - Complete SEO overview and best practices
+- **[Search Console Setup](./SEARCH-CONSOLE-SETUP.md)** - Step-by-step submission guide
+- **[Implementation Summary](./SEO-IMPLEMENTATION-SUMMARY.md)** - Detailed report of all changes
+
+### Validation
+
+Run SEO validation:
+```bash
+python validate-seo.py
+```
+
+### Configuration
+
+Update production URL in `seo-config.js` when deploying to custom domain.
 
 ---
 
