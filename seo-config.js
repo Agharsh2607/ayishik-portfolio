@@ -5,8 +5,8 @@
  */
 
 const SEO_CONFIG = {
-  // UPDATE THIS WITH YOUR PRODUCTION DOMAIN
-  SITE_URL: 'https://agharsh2607.github.io/ayishik-portfolio',
+  // PRODUCTION DOMAIN
+  SITE_URL: 'https://ayishik-gupta.vercel.app',
   
   // Site Information
   SITE_NAME: 'Ayishik Gupta Portfolio',

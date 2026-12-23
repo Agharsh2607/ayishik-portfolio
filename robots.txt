@@ -17,7 +17,7 @@ User-agent: Slurp
 Allow: /
 
 # Sitemap location
-Sitemap: https://agharsh2607.github.io/ayishik-portfolio/sitemap.xml
+Sitemap: https://ayishik-gupta.vercel.app/sitemap.xml
 
 # Crawl delay (optional, polite to servers)
 Crawl-delay: 1
