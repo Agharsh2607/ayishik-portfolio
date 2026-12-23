@@ -1,2 +1,23 @@
+# Robots.txt for Ayishik Gupta Portfolio
+# Allow all legitimate search engine crawlers
+
 User-agent: *
 Allow: /
+Disallow: /_next/static/
+Disallow: /api/
+
+# Allow specific search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Sitemap location
+Sitemap: https://agharsh2607.github.io/ayishik-portfolio/sitemap.xml
+
+# Crawl delay (optional, polite to servers)
+Crawl-delay: 1
