@@ -1,0 +1,4 @@
+:HL["/_next/static/css/a77d7494c5accca8.css","style"]
+:HL["/images/ayishik-hd.webp","image",{"fetchPriority":"high"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"CgRebuBVc3wSS9CTsnLHU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
